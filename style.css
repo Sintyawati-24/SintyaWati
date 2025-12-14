@@ -1,0 +1,1787 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    background: #d8d8e1;
+}
+
+.container {
+    width: 330px;
+    height: 100vh;
+    background: linear-gradient(#d8d8e1, #cdd3ea, #b0b5c5, #9a97a3);
+    padding: 30px;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.logo-area {
+    width: 50px;
+    height: 50px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.2);
+}
+
+.logo {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+}
+
+.title {
+    margin-top: 90px;
+    font-size: 32px;
+    line-height: 40px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.4);
+}
+
+.subtitle {
+    font-size: 12px;
+    margin-top: 5px;
+    opacity: 0.7;
+}
+
+.form {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+label {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+    padding: 8px 12px;
+    background: #f5dada;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+}
+
+.login-btn {
+    margin-top: 10px;
+    width: 110px;
+    padding: 8px 0;
+    border: none;
+    background: rgba(255,255,255,0.8);
+    border-radius: 15px;
+    cursor: pointer;
+    font-weight: 700;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+    transition: 0.2s;
+}
+
+.login-btn:hover {
+    background: rgb(110, 99, 253);
+}
+
+/* ini form index 1 */
+
+* {
+    margin : 0;
+    padding : 0;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(#e0e2e7, #cfd6eb, #b8bed0, #9c98a3);
+}
+
+.header {
+     position: relative;
+  top: -190px; /* geser ke atas */
+    width: 100%;
+    height: 70px;
+    background: rgba(254, 83, 83, 0.3);
+    backdrop-filter: blur(3px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.logo-text {
+    font-size: 16px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.logo-circle {
+    width: 45px;
+    height: 45px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 8px rgba(0,0,0,0.2);
+}
+
+.logo-img {
+    width: 38px;
+    height: 38px;
+    object-fit: cover;
+}
+
+.content-box {
+    margin-top: 70px;
+    width: 180px;
+    padding: 40px 60px;
+    background: #f8e5e5;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.role-btn {
+    width: 180px;
+    background: #d3d5d7;
+    padding: 12px 0;
+    font-size: 18px;
+    font-weight: 700;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+    transition: 0.2s ease;
+}
+
+.role-btn:hover {
+    background: #ececec;
+}
+
+/* ini form index 2 */
+/* --- Styling Dasar dan Reset --- */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0; /* Latar belakang abu-abu muda */
+    margin: 0;
+    padding: 0;
+    /* Menggunakan Flexbox untuk memusatkan container secara vertikal */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Memastikan body memenuhi tinggi viewport */
+}
+
+/* --- Header Top (EFFLORIST) --- */
+.header-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 20px;
+    background-color: #0076fc; /* Warna biru gelap untuk header */
+    color: white;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.header-top .title {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin: 0;
+}
+
+.logo {
+    width: 30px; /* Ukuran logo placeholder */
+    height: 30px;
+    /* Anda bisa mengganti ini dengan gambar logo asli */
+    background-color: white; 
+    border-radius: 50%;
+}
+
+/* --- Login Container --- */
+.login-container {
+    flex-grow: 1; /* Memastikan container mengisi ruang sisa */
+    display: flex;
+    justify-content: center; /* Memusatkan horizontal */
+    align-items: center; /* Memusatkan vertikal */
+    padding-top: 20px; /* Jarak tambahan dari header */
+}
+
+.login-box {
+    width: 100%;
+    max-width: 400px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* --- Login Header (Login Khusus Pegawai) --- */
+.login-header {
+    background-color: #dbe4f1; /* Warna latar belakang abu-abu/biru muda */
+    color: #1a426f; /* Warna teks biru gelap */
+    padding: 10px 0;
+    margin: -20px -20px 20px -20px; /* Menutupi padding box */
+    border-radius: 8px 8px 0 0;
+}
+
+.login-header h2 {
+    margin: 0;
+    font-size: 1.2em;
+    font-weight: normal; /* Membuat teks tidak terlalu tebal */
+}
+
+/* --- Form Styling --- */
+.login-form {
+    text-align: left;
+    padding: 0 40px;
+}
+
+.input-group {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.input-group label {
+    width: 100px; /* Lebar label yang tetap */
+    min-width: 100px;
+    margin-right: 10px;
+    font-weight: bold;
+    color: #444;
+}
+
+.input-group input[type="text"],
+.input-group input[type="password"] {
+    flex-grow: 1;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #f7f7f7; /* Warna input field yang terlihat di gambar */
+}
+
+/* --- Tombol Login --- */
+.login-btn {
+    width: 300px; /* Tentukan lebar maksimum form login Anda */
+    margin: 20px auto; /* Menengahkan seluruh kotak login */
+    text-align: center; /* Membantu menengahkan elemen di dalam wadah jika bukan flexbox */
+}
+
+.login-btn {
+    display: block; /* Penting agar margin auto bekerja atau untuk memanjang */
+    width: 100%; /* Membuat tombol memanjang sesuai lebar wadah 300px */
+    padding: 10px 0; /* Memberi tinggi pada tombol */
+    margin-top: 15px; /* Memberi jarak dari elemen di atasnya */
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff; /* Contoh warna */
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+}
+/* --- Link Pelanggan --- */
+.link-area {
+    margin-top: 15px;
+    
+}
+
+.customer-link {
+
+    color: #000000;
+    text-decoration: none;
+    font-size: 0.9em;
+}
+
+.customer-link:hover {
+    text-decoration: underline;
+}
+
+/* Penyesuaian agar teks terlihat lebih halus */
+label, .btn-login, .customer-link {
+    text-transform: lowercase; /* Meniru tampilan huruf kecil seperti di gambar */
+}
+.login-header h2 {
+    text-transform: none; /* Biarkan judul tetap normal */
+}
+
+/* INI FORM DASHBOARD */
+/* GLOBAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f5f5f5;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.header {
+    background: #ff5722;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.search-bar {
+    width: 450px;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 3px;
+}
+
+.cart-icon {
+    width: 30px;
+    cursor: pointer;
+}
+
+/* LAYOUT */
+.main {
+    display: flex;
+    width: 100%;
+    padding: 20px;
+    gap: 20px;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 220px;
+    background: white;
+    padding: 20px;
+    border-radius: 6px;
+    height: fit-content;
+}
+
+.sidebar h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.filter-section {
+    margin-bottom: 20px;
+}
+
+.filter-title {
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.sidebar label {
+    display: block;
+    font-size: 14px;
+    margin: 6px 0;
+}
+
+/* CONTENT */
+.content {
+    flex: 1;
+}
+
+/* SORT BAR */
+.sort-bar {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.sort-bar button {
+    padding: 8px 20px;
+    border: 1px solid #ddd;
+    background: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.sort-bar button.active {
+    background: #ff5722;
+    color: white;
+}
+
+.sort-select {
+    margin-left: auto;
+    padding: 8px 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+/* PRODUK GRID */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 6px;
+    padding: 12px;
+    box-shadow: 0 0 4px rgba(0,0,0,0.1);
+    transition: 0.2s;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.name {
+    font-size: 14px;
+    margin: 8px 0 5px;
+    height: 38px;
+    overflow: hidden;
+}
+
+.price {
+    color: #e53935;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.rating {
+    font-size: 12px;
+    color: #777;
+    margin-top: 5px;
+}
+body {
+    background: #e5e5f0;
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 1200px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 18px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #cdd3e6;
+    padding: 15px 20px;
+    border-radius: 15px;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.icon-cart {
+    width: 28px;
+    cursor: pointer;
+}
+
+/* BANNER */
+.banner {
+    margin-top: 20px;
+    background: #f7e4e6;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.banner p {
+    font-size: 24px;
+    font-weight: 500;
+}
+
+/* TABS */
+.tabs {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 20px;
+}
+
+.tabs span {
+    font-size: 22px;
+    font-weight: 600;
+    opacity: 0.6;
+    cursor: pointer;
+}
+
+.tabs .active {
+    opacity: 1;
+}
+
+/* PRODUCT GRID */
+.product-grid {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.product-card {
+    background: #f7f7f7;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.product-card p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* FOOTER */
+/* Container menu bawah */
+.bottom-menu {
+    display: flex;
+    justify-content: center;
+    gap: 30px;         /* jarak antar tombol */
+    background: #f2e4e6;/* warna soft pink seperti contoh */
+    padding: 15px 20px;
+    border-radius: 15px;
+}
+
+/* Tombol ikon */
+.menu-btn {
+    width: 60px;
+    height: 60px;
+    background: #ffffff;
+    border-radius: 20px;     /* bentuk rounded */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+/* Hover */
+.menu-btn:hover {
+    transform: scale(1.05);
+    background: #f7f7f7;
+}
+
+/* Gambar ikon */
+.menu-btn img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+    opacity: 0.9;
+}
+.menu-btn6 {
+    width: 60px;
+    height: 60px;
+    background: #ffffff;
+    border-radius: 20px;     /* bentuk rounded */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+/* ini form logout */
+
+/* Warna-warna yang diinspirasi dari gambar */
+:root {
+    --primary-bg: #f8f0f4; /* Pink sangat muda, latar belakang utama */
+    --header-bg: #e1eaf3; /* Biru muda keabuan, latar atas */
+    --confirmation-box-bg: #e5e5e5; /* Abu-abu muda, kotak konfirmasi */
+    --button-bg: #e5e0eb; /* Ungu muda pucat, tombol */
+    --border-color: #a3c4f3; /* Biru muda cerah, bingkai luar */
+    --text-color: #333;
+    --fancy-font: 'Dancing Script', cursive; /* Untuk teks dekoratif */
+    --main-font: 'Playfair Display', serif; /* Untuk teks judul/utama */
+}
+
+body {
+    font-family: var(--main-font);
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0; /* Latar belakang di luar bingkai utama */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Kontainer utama untuk tampilan desktop */
+.desktop-container {
+    width: 800px; /* Ukuran yang ideal untuk desktop, bisa diubah */
+    height: 90vh;
+    border: 8px solid var(--border-color);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    display: grid;
+    grid-template-areas: 
+        "header header"
+        "main main";
+    grid-template-rows: 60px 1fr;
+    background-color: var(--primary-bg);
+    overflow: hidden;
+}
+
+/* Header */
+.header {
+    grid-area: header;
+    background-color: var(--header-bg);
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--text-color);
+    letter-spacing: 2px;
+}
+
+.user-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    /* Efek ikon user di gambar */
+    border: 2px solid var(--text-color); 
+}
+
+/* Konten Utama */
+.main-content {
+    grid-area: main;
+    padding: 20px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Logout dan Keranjang (Posisi seperti di gambar) */
+.logout-link {
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    font-size: 14px;
+    color: var(--text-color);
+    opacity: 0.7;
+}
+
+.shopping-cart {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+}
+
+.cart-icon {
+    width: 24px;
+    height: 24px;
+}
+
+/* Kotak Konfirmasi Utama */
+.confirmation-box {
+    margin-top: 50px; /* Jarak dari atas */
+    width: 450px; /* Ukuran kotak konfirmasi di desktop */
+    min-height: 300px;
+    background-color: var(--primary-bg);
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+    padding: 20px;
+    text-align: center;
+}
+
+.confirmation-header {
+    background-color: var(--confirmation-box-bg);
+    color: var(--text-color);
+    font-size: 24px;
+    font-weight: 700;
+    padding: 15px 20px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+    /* Font yang lebih tebal dan formal */
+    font-family: var(--main-font); 
+}
+
+.confirmation-body {
+    margin-bottom: 50px;
+}
+
+.question {
+    /* Meniru gaya font "script" di gambar */
+    font-family: var(--fancy-font); 
+    font-size: 28px;
+    font-weight: 400;
+    color: var(--text-color);
+    margin: 0;
+    line-height: 1.5;
+}
+
+.emoji {
+    /* Meniru gaya font "script" di gambar */
+    font-family: var(--fancy-font);
+    font-size: 30px;
+    color: var(--text-color);
+    margin-top: 5px;
+    user-select: none; /* Agar tidak bisa diseleksi */
+}
+
+/* Tombol Aksi */
+.confirmation-actions {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    padding: 0 40px;
+}
+
+.btn {
+    flex-grow: 1;
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 20px; /* Border radius besar seperti di gambar */
+    cursor: pointer;
+    transition: background-color 0.3s, box-shadow 0.3s;
+    /* Meniru gaya font "script" di gambar */
+    font-family: var(--fancy-font); 
+    font-weight: 700;
+    letter-spacing: 1px;
+    
+    /* Latar belakang tombol yang terlihat pucat/elegan */
+    background-color: var(--button-bg); 
+    color: var(--text-color);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.btn:hover {
+    background-color: #d8d0e0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Bottom Navigation (Footer) */
+.bottom-nav {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px 0;
+    background-color: var(--primary-bg); /* Mengambil warna background utama */
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.nav-item {
+    cursor: pointer;
+    padding: 5px;
+    opacity: 0.8;
+}
+
+.nav-item:hover {
+    opacity: 1;
+}
+
+.nav-item img {
+    width: 28px;
+    height: 28px;
+}
+
+/* ini pengelolaan pegawai */
+
+/* --- 1. SKEMA WARNA DARI PROTOTIPE FINAL --- */
+:root {
+    --color-navbar: #9999CC;        /* Ungu Muda Kebiruan */
+    --color-sidebar: #FFEBEB;       /* Merah Muda Pucat */
+    --color-content-bg: #CCCCCC;    /* Abu-abu Sedang */
+    --color-header-box: #E0E0E0;    /* Latar Judul Terang */
+    --color-header-border: #B8860B; /* Garis Coklat Muda */
+    --color-panel-bg: #FFFFFF;      /* Putih untuk panel utama */
+    --color-button: #F0F0F0;        /* Putih Gading */
+    --color-dark-text: #333333;
+    --color-light-text: #666666;
+    --status-diproses-color: #FFA07A; /* Salmon untuk diproses */
+    --status-dikirim-color: #6495ED;  /* CornflowerBlue untuk dikirim */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #b0b0b0; /* Latar utama lebih gelap */
+    color: var(--color-dark-text);
+}
+
+/* --- 2. HEADER (NAVBAR) - Menggunakan Flexbox --- */
+.navbar {
+     margin-left: auto;
+     margin-right: 0;
+    display: flex;/* Menggunakan Flexbox pada Header */
+    justify-content: space-between; /* Untuk memisahkan logo/keranjang dan tombol aksi */
+    align-items: center;
+    /* Tambahkan styling background dan padding di sini */
+}
+
+.user-actions
+   {
+    width: 300px;
+    margin-left: auto;
+     margin-right: 0;
+    float: left;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 30px;
+   }
+   .btn
+.logo {
+    font-size: 20px;
+    font-weight: 700;
+    color: white;
+}
+
+.user-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    padding: 8px 15px;
+    border: 1px solid #AAA;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn-profil, .btn-logout {
+    
+    
+    background-color: var(--color-button);
+    color: var(--color-dark-text);
+}
+
+/* --- 3. DASHBOARD WRAPPER - Kontainer Utama Layout --- */
+.dashboard-wrapper {
+    display: flex;
+    min-height: calc(100vh - 54px); /* Mengisi sisa layar */
+}
+
+/* --- 4. SIDEBAR - Menu Kiri --- */
+.sidebar-menu {
+    width: 250px;
+    background-color: var(--color-sidebar);
+    padding: 20px 0;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar-title {
+    font-size: 16px;
+    color: var(--color-dark-text);
+    padding: 0 20px 15px;
+    font-weight: normal;
+}
+
+.nav-item {
+    display: block;
+    padding: 12px 20px;
+    text-decoration: none;
+    color: var(--color-dark-text);
+    font-weight: 500;
+    margin-bottom: 5px;
+    /* Efek visual sesuai prototipe */
+    border-left: 5px solid transparent; 
+}
+
+.nav-item.active {
+    background-color: var(--color-content-bg);
+    border-left: 5px solid var(--color-header-border); /* Aksen untuk aktif */
+    font-weight: bold;
+}
+.nav-item i {
+    margin-right: 10px;
+}
+
+/* --- 5. CONTENT CONTAINER - Konten Utama --- */
+.content-container {
+    flex-grow: 1;
+    padding: 30px;
+    background-color: var(--color-content-bg); /* Abu-abu Sedang */
+}
+
+/* Header Box untuk Judul */
+.content-header-card {
+    margin-bottom: 20px;
+    /* Menggunakan Flexbox untuk memusatkan kotak judul */
+    display: flex; 
+    justify-content: center;
+}
+
+.header-title-box {
+    padding: 8px 30px;
+    background-color: var(--color-header-box);
+    border: 2px solid var(--color-header-border);
+    font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+    color: var(--color-dark-text);
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+    /* Penting: Pastikan tidak ada margin/padding yang membuat tumpukan di luar ini */
+}
+
+/* --- 6. ORDER MANAGEMENT PANEL - Konten Daftar Pesanan --- */
+.order-management-panel {
+    background-color: var(--color-content-bg);
+    padding: 20px;
+    border: 1px solid #A0A0A0; 
+    /* Kontainer panel menggunakan tata letak blok standar, tidak tumpang tindih */
+}
+
+/* Control Area - Filter dan Urutkan */
+.controls-area {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+.control-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.control-input {
+    padding: 5px 10px;
+    border: 1px solid #999;
+    background-color: white;
+}
+
+/* --- 7. TABLE AREA - Menggunakan Kotak Putih untuk Data --- */
+.table-area {
+    background-color: var(--color-panel-bg); /* Putih */
+    padding: 15px;
+    border: 1px solid #AAAAAA;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.05);
+    overflow-x: auto; /* Penting agar tabel tidak meluber di layar kecil */
+    margin-bottom: 20px; /* Jarak antara tabel dan tombol update */
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.data-table th, .data-table td {
+    padding: 10px 15px;
+    text-align: left;
+    border-bottom: 1px solid #EEE;
+}
+
+.data-table th {
+    background-color: #EFEFEF;
+    font-weight: bold;
+}
+
+/* Styling Status dan Aksi (untuk membedakan di tabel) */
+.status-diproses { color: var(--status-diproses-color); font-weight: bold; }
+.status-dikirim { color: var(--status-dikirim-color); font-weight: bold; }
+.action-detail { font-weight: bold; color: #4CAF50; }
+
+
+/* --- 8. UPDATE ACTION AREA --- */
+.update-action-area {
+    display: flex;
+    justify-content: flex-end; /* Memindahkan tombol ke kanan */
+}
+
+.btn-update {
+    background-color: var(--color-button); 
+    color: var(--color-dark-text);
+    padding: 10px 20px;
+    border: 1px solid #777;
+    font-weight: bold;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* --- 9. RESPONSIVITAS - Mengatasi Tumpukan di Ponsel --- */
+@media (max-width: 768px) {
+    
+    .dashboard-wrapper {
+        flex-direction: column; /* Tumpuk Sidebar di atas Konten */
+    }
+
+    .sidebar-menu {
+        width: 100%;
+        padding: 10px 0;
+    }
+    
+    /* Menu Horizontal di Ponsel */
+    .nav-menu {
+        display: flex;
+        justify-content: space-around;
+    }
+    
+    .nav-item {
+        padding: 10px 5px;
+        text-align: center;
+        flex-grow: 1;
+        font-size: 14px;
+        border-left: none;
+        border-bottom: 3px solid transparent;
+    }
+    
+    .nav-item.active {
+        border-left: none;
+        border-bottom: 3px solid var(--color-header-border);
+        background-color: rgba(255, 255, 255, 0.5); /* Latar lebih transparan */
+    }
+    
+    .nav-item i {
+        display: none; /* Sembunyikan ikon di ponsel agar tidak terlalu padat */
+    }
+    
+    .content-container {
+        padding: 15px;
+    }
+    
+    .controls-area {
+        flex-direction: column; /* Filter dan Urutkan ditumpuk vertikal */
+        gap: 10px;
+    }
+    
+    .btn-update {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* ini form detailproduk */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background-color: #f5f0ee;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 60px;
+    background-color: #d8d2ce;
+}
+
+.logo {
+    font-size: 26px;
+    letter-spacing: 2px;
+}
+
+.search {
+    width: 400px;
+    padding: 10px 15px;
+    border-radius: 25px;
+    border: none;
+}
+
+.cart {
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* Main Layout */
+.container {
+    display: flex;
+    gap: 60px;
+    padding: 60px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Image */
+.product-image img {
+    width: 400px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* Product Detail */
+.product-detail {
+    flex: 1;
+}
+
+.product-detail h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.form-group input[type="number"] {
+    width: 80px;
+    padding: 6px;
+}
+
+.sizes label {
+    margin-right: 20px;
+}
+
+.description {
+    margin: 25px 0;
+    line-height: 1.6;
+}
+
+.content {
+    margin-bottom: 30px;
+    padding-left: 20px;
+}
+
+.content li {
+    margin-bottom: 10px;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    gap: 20px;
+}
+
+button {
+    padding: 14px 28px;
+    border-radius: 25px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.checkout {
+    background-color: #c7b6ac;
+}
+
+.cart-btn {
+    background-color: #b59f93;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #d8d2ce;
+    margin-top: 40px;
+}
+
+/* ini foem dashboard yang asli */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f0f0f0;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+/* NAVBAR */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #e0e0e0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    border-bottom: 1px solid #bbb;
+    z-index: 10;
+}
+
+.logo {
+    font-weight: bold;
+}
+
+.navbar input {
+    flex: 1;
+    padding: 6px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+.icons span {
+    margin-left: 10px;
+    font-size: 18px;
+}
+
+/* FEED */
+.feed {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 10px;
+    padding: 10px;
+}
+
+.product {
+    background: #fff;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.product img {
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+}
+
+.info {
+    padding: 8px;
+}
+
+.info p {
+    font-size: 14px;
+}
+
+.info span {
+    font-size: 13px;
+    color: #d32f2f;
+    font-weight: bold;
+}
+
+/* FOOTER */
+.footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: #e0e0e0;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0;
+    border-top: 1px solid #bbb;
+    font-size: 20px;
+}
+
+/* RESPONSIVE */
+@media (min-width: 768px) {
+    .feed {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+
+/* ini form keranjang kuning */
+.navbar-top {
+    margin-left:1200px;
+    margin-right: 0;
+    background: #cfd8e6;
+    height: 55px;
+    padding: 0 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.user-icon {
+    width: 36px;
+    height: 36px;
+    background: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", serif;
+}
+
+body {
+    background: #9b9b9b;
+}
+
+/* HEADER */
+.header {
+    background: #cfd6e5;
+    padding: 12px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* WRAPPER */
+.wrapper {
+    background: #f7eaea;
+    max-width: 420px;
+    margin: 10px auto 80px;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+/* TITLE */
+.title-box {
+    background: #e0e0e0;
+    border: 2px solid #4fa3ff;
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 15px;
+    font-style: italic;
+}
+
+/* SEARCH */
+.search-box {
+    background: #e5e5e5;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+
+.search-box input {
+    border: none;
+    background: transparent;
+    outline: none;
+    width: 100%;
+}
+
+/* SECTION */
+.section-title {
+    margin-bottom: 10px;
+}
+
+/* ITEM */
+.item-card {
+    background: #dedede;
+    border-radius: 10px;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+    position: relative;
+}
+
+.item-text p {
+    font-size: 13px;
+}
+
+.price {
+    font-weight: bold;
+}
+
+/* IMAGE */
+.item-img img {
+    width: 90px;
+    border-radius: 8px;
+}
+
+/* ACTION */
+.item-action {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    display: flex;
+    gap: 6px;
+}
+
+.item-action button {
+    border: none;
+    padding: 4px 6px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.delete {
+    background: #f44336;
+    color: white;
+}
+
+.check {
+    background: #4caf50;
+    color: white;
+}
+
+/* SUBTOTAL */
+.subtotal {
+    background: #e0e0e0;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+/* BUTTON */
+.button-group {
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    flex: 1;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.gray {
+    background: #e0e0e0;
+}
+
+.purple {
+    background: #d6c8e8;
+}
+
+/* FOOTER */
+.footer {
+    background: #cfcfcf;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+}
+
+/* RESPONSIVE */
+@media (min-width: 768px) {
+    .wrapper {
+        max-width: 700px;
+    }
+
+    .item-card {
+        grid-template-columns: 2fr 1fr;
+    }
+
+    .item-img img {
+        width: 140px;
+    }
+}
+/* ini form pembayaran */
+
+* {
+    box-sizing: border-box;
+    font-family: "Georgia", serif;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #eaeef6;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.app {
+    width: 360px;
+    background: #f7eaea;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* HEADER */
+.header {
+    background: #cfd8e6;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 18px;
+    letter-spacing: 2px;
+}
+
+.profile {
+    width: 35px;
+    height: 35px;
+    background: #fff;
+    border-radius: 50%;
+}
+
+/* TITLE */
+.title-box {
+    background: #e8e8e8;
+    margin: 15px;
+    padding: 12px;
+    border-radius: 20px;
+    text-align: center;
+    font-style: italic;
+}
+
+/* PAYMENT */
+.payment {
+    margin: 15px;
+}
+
+.payment-title {
+    background: #ddd;
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.payment-item {
+    background: #f5eaea;
+    border-top: 1px solid #aaa;
+    border-bottom: 1px solid #aaa;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.payment-item img {
+    height: 35px;
+    max-width: 100px;
+}
+
+/* CHECKBOX */
+.payment-item input {
+    width: 20px;
+    height: 20px;
+}
+
+/* BUTTONS */
+.action-buttons {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+}
+
+.btn {
+    width: 45%;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    background: #ddd;
+    font-style: italic;
+    cursor: pointer;
+}
+
+/* BOTTOM NAV */
+.bottom-nav {
+    background: #eee;
+    padding: 10px 0;
+    display: flex;
+    justify-content: space-around;
+    font-size: 20px;
+}
+
+/* ini metode pembayaran ke 3 */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f2f2f2;
+  display: flex;
+  justify-content: center;
+}
+
+.app {
+  width: 375px;
+  background: #f7eaea;
+  padding: 16px;
+  padding-bottom: 80px;
+}
+
+.header {
+  background: #d9dde6;
+  padding: 12px;
+  text-align: center;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+.notice {
+  background: #fbe4e4;
+  border: 1px solid #e6bcbc;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.card {
+  background: #e6e6e6;
+  padding: 14px;
+  border-radius: 12px;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.label {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.va {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.total {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.btn-secondary {
+  background: #d1d1d1;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.instructions {
+  background: #e0e0e0;
+  padding: 14px;
+  border-radius: 12px;
+  margin-bottom: 14px;
+}
+
+.instructions h3 {
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+.instructions ol {
+  padding-left: 18px;
+  font-size: 14px;
+}
+
+.subtotal {
+  background: #d9dde6;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.btn-primary {
+  width: 100%;
+  background: #c8b5f5;
+  border: none;
+  padding: 14px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  width: 375px;
+  background: #ffffff;
+  display: flex;
+  justify-content: space-around;
+  padding: 12px 0;
+  border-top: 1px solid #ddd;
+}
+
+.bottom-nav span {
+  font-size: 20px;
+}
+
+
+/* Ini form lihat pesanan */

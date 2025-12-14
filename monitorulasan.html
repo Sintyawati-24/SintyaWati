@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Monitoring Ulasan dan Rating - Efflorist</title>
+
+<style>
+body{
+    margin:0;
+    font-family:"Poppins", sans-serif;
+    background:#e6e6ea;
+}
+
+/* CONTAINER */
+.app{
+    width:1200px;
+    margin:30px auto;
+    background:#fbeeee;
+    border-radius:22px;
+    padding:25px;
+    box-shadow:0 5px 18px rgba(0,0,0,0.15);
+}
+
+/* HEADER */
+.header{
+    background:#cfd6ea;
+    padding:18px 25px;
+    border-radius:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-weight:bold;
+    font-size:22px;
+    letter-spacing:2px;
+}
+
+.profile{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    background:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* SUB TITLE */
+.sub-title{
+    margin-top:15px;
+    font-size:14px;
+    opacity:0.8;
+}
+
+/* TITLE */
+.title{
+    margin:15px auto 25px;
+    background:#e4e0e6;
+    padding:12px;
+    border-radius:14px;
+    font-size:22px;
+    font-weight:600;
+    text-align:center;
+    width:55%;
+}
+
+/* TOP INFO */
+.info-box{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:25px;
+    margin-bottom:25px;
+}
+
+.card{
+    background:#fff;
+    padding:20px;
+    border-radius:14px;
+}
+
+.rating-stars{
+    font-size:20px;
+    line-height:1.4;
+}
+
+.search-box{
+    display:flex;
+    align-items:center;
+    background:#f2f2f2;
+    padding:10px;
+    border-radius:12px;
+    margin-top:15px;
+}
+
+.search-box input{
+    border:none;
+    outline:none;
+    background:transparent;
+    margin-left:8px;
+    width:100%;
+}
+
+/* REVIEW */
+.review{
+    background:#fff;
+    padding:20px;
+    border-radius:16px;
+    margin-bottom:20px;
+}
+
+.review h4{
+    margin:0 0 5px;
+}
+
+.review p{
+    margin:5px 0;
+}
+
+.review .action{
+    margin-top:10px;
+}
+
+.review button{
+    padding:6px 14px;
+    border:none;
+    border-radius:10px;
+    background:#e4e0e6;
+    cursor:pointer;
+    margin-right:10px;
+}
+
+/* MENU ADMIN */
+.menu-admin{
+    margin-top:30px;
+    display:flex;
+    justify-content:center;
+    gap:25px;
+}
+
+.menu-admin button{
+    padding:12px 20px;
+    border:none;
+    border-radius:15px;
+    background:#e4e0e6;
+    cursor:pointer;
+}
+
+/* FOOTER */
+.footer{
+    margin-top:35px;
+    background:#f2e4e6;
+    padding:15px;
+    border-radius:15px;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+}
+
+.footer .icon{
+    width:55px;
+    height:55px;
+    background:#fff;
+    border-radius:18px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    box-shadow:0 0 6px rgba(0,0,0,0.1);
+}
+</style>
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- HEADER -->
+    <div class="header">
+        <div class="logo">EFFLORIST</div>
+        <div class="profile">🌸</div>
+    </div>
+
+    <div class="sub-title">Manajemen Toko</div>
+
+    <div class="title">Monitoring Ulasan dan Rating</div>
+
+    <!-- INFO -->
+    <div class="info-box">
+
+        <div class="card">
+            <strong>Rating Rata-Rata</strong>
+            <p>[4.8 / 5.00] | 188+</p>
+            <div class="rating-stars">
+                ★★★★★<br>
+                ★★★★☆<br>
+                ★★★☆☆<br>
+                ★★☆☆☆<br>
+                ★☆☆☆☆
+            </div>
+        </div>
+
+        <div class="card">
+            <strong>Total Ulasan: *****</strong>
+
+            <div class="search-box">
+                🔍 <input type="text" placeholder="Cari Produk">
+            </div>
+        </div>
+
+    </div>
+
+    <!-- REVIEW 1 -->
+    <div class="review">
+        <h4>Ulasan dari pelanggan!!!</h4>
+        <p>Pelanggan: Riska | Rating: ⭐⭐⭐⭐⭐ (5/5) | Produk: Buket Lily</p>
+        <p>Komentar: "Bunganya masih segar. Pengiriman cepat."</p>
+        <div class="action">
+            <button>balas</button>
+            <button>sembunyikan</button>
+        </div>
+    </div>
+
+    <!-- REVIEW 2 -->
+    <div class="review">
+        <h4>Ulasan dari pelanggan!!!</h4>
+        <p>Pelanggan: Andi | Rating: ⭐⭐⭐⭐☆ (4/5) | Produk: Buket Mawar</p>
+        <p>Komentar: "Lumayan mahal tapi saya suka."</p>
+    </div>
+
+    <!-- MENU -->
+    <div class="menu-admin">
+        <button>Daftar Pesanan</button>
+        <button>Riwayat Pesanan</button>
+        <button>Kelola Produk</button>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        <div class="icon">👤</div>
+        <div class="icon">🚪</div>
+    </div>
+
+</div>
+
+</body>
+</html>

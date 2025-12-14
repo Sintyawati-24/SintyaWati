@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Florist</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(180deg, #dfe6f3, #9a9a9a);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* Container utama */
+    .app {
+      width: 100%;
+      max-width: 420px; /* versi HP */
+      min-height: 90vh;
+      background: transparent;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Header */
+    header {
+      height: 56px;
+      background: #cfd8ea;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 16px;
+    }
+
+    header h1 {
+      font-size: 14px;
+      letter-spacing: 1px;
+      margin: 0;
+    }
+
+    .profile {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: #eee;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+    }
+
+    /* Konten */
+    .content {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 24px;
+    }
+
+    .card {
+      width: 100%;
+      background: #fdeeee;
+      border-radius: 18px;
+      padding: 32px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .menu {
+      background: #e0e0e0;
+      border-radius: 18px;
+      padding: 18px;
+      text-align: center;
+      font-weight: bold;
+      font-size: 18px;
+      letter-spacing: 1px;
+      cursor: pointer;
+      box-shadow: inset 0 0 0 2px #bdbdbd;
+    }
+
+    /* =====================
+       DESKTOP VERSION
+       ===================== */
+    @media (min-width: 768px) {
+      body {
+        align-items: stretch;
+      }
+
+      .app {
+        max-width: 1000px;
+        min-height: 100vh;
+      }
+
+      header {
+        height: 70px;
+        padding: 0 32px;
+      }
+
+      header h1 {
+        font-size: 18px;
+      }
+
+      .profile {
+        width: 36px;
+        height: 36px;
+        font-size: 16px;
+      }
+
+      .content {
+        padding: 40px;
+      }
+
+      .card {
+        max-width: 700px;
+        margin: auto;
+        padding: 48px;
+        gap: 32px;
+      }
+
+      .menu {
+        font-size: 22px;
+        padding: 24px;
+        transition: all 0.2s ease;
+      }
+
+      .menu:hover {
+        background: #d6d6d6;
+        transform: translateY(-4px);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h2>SELAMAT DATANG DI EFFLORIST</h2>
+      <div class="profile">🌸</div>
+    </header>
+<h3>Sistem Penjualan Bucket Bunga Secara Online</h3>
+    <div class="content">
+      <div class="card">
+        <a href="dasboard.html"><div class="menu">PELANGGAN</div></a>
+        <a href="login pegawai.html"><div class="menu">MANAJEMEN TOKO</div></a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Ubah Kata Sandi - Efflorist</title>
+
+<style>
+body{
+    margin:0;
+    font-family:"Poppins", sans-serif;
+    background:#e6e6ea;
+}
+
+/* CONTAINER */
+.app{
+    width:1100px;
+    margin:30px auto;
+    background:#fbeeee;
+    border-radius:22px;
+    padding:25px;
+    box-shadow:0 5px 18px rgba(0,0,0,0.15);
+    min-height:650px;
+}
+
+/* HEADER */
+.header{
+    background:#cfd6ea;
+    padding:18px 25px;
+    border-radius:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-weight:bold;
+    font-size:22px;
+    letter-spacing:2px;
+}
+
+.profile{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    background:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* SUB TITLE */
+.sub-title{
+    margin-top:15px;
+    font-size:14px;
+    opacity:0.8;
+}
+
+/* TITLE */
+.title{
+    margin:15px auto 30px;
+    background:#e4e0e6;
+    padding:12px;
+    border-radius:14px;
+    font-size:22px;
+    font-weight:600;
+    text-align:center;
+    width:50%;
+}
+
+/* SECURITY BOX */
+.security-box{
+    background:#fdeeee;
+    padding:30px;
+    border-radius:18px;
+    width:70%;
+    margin:0 auto;
+    position:relative;
+}
+
+/* LABEL KEAMANAN */
+.security-label{
+    position:absolute;
+    top:-18px;
+    left:20px;
+    background:#e4e0e6;
+    padding:6px 18px;
+    border-radius:6px;
+    font-weight:600;
+    font-size:14px;
+}
+
+/* FORM */
+.form{
+    margin-top:20px;
+    display:grid;
+    grid-template-columns: 1fr 2fr;
+    gap:20px 25px;
+    align-items:center;
+}
+
+.form input{
+    padding:10px 12px;
+    border:none;
+    border-radius:8px;
+    background:#fff;
+    outline:none;
+}
+
+/* BUTTON */
+.btn-area{
+    margin-top:40px;
+    display:flex;
+    justify-content:space-between;
+}
+
+.btn-area button{
+    padding:12px 26px;
+    border:none;
+    border-radius:14px;
+    background:#e4e0e6;
+    cursor:pointer;
+    font-weight:600;
+}
+
+/* FOOTER ICON */
+.footer-icon{
+    position:absolute;
+    right:40px;
+    top:210px;
+    width:55px;
+    height:55px;
+    background:#fff;
+    border-radius:18px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    box-shadow:0 0 6px rgba(0,0,0,0.1);
+}
+</style>
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- HEADER -->
+    <div class="header">
+        <div class="logo">EFFLORIST</div>
+        <div class="profile">🌸</div>
+    </div>
+
+    <div class="sub-title">Manajemen Toko</div>
+
+    <div class="title">Ubah Kata Sandi</div>
+
+    <!-- SECURITY FORM -->
+    <div class="security-box">
+        <div class="security-label">KEAMANAN</div>
+
+        <div class="form">
+            <label>Kata Sandi Lama :</label>
+            <input type="password">
+
+            <label>Kata Sandi Baru :</label>
+            <input type="password">
+
+            <label>Konfirmasi Kata Sandi :</label>
+            <input type="password">
+        </div>
+
+        <div class="btn-area">
+            <a href="profil pegawai.html"><button>BATAL</button></a>
+            <a href="perubahanberhasil.html"><button>UPDATE SANDI</button></a>
+        </div>
+    </div>
+
+    <!-- ICON -->
+    <div class="footer-icon">🚪</div>
+
+</div>
+
+</body>
+</html>

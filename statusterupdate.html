@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Florist | Riwayat Pesanan</title>
+  <style>
+    *{box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+    body{
+      margin:0;min-height:100vh;
+      background:linear-gradient(180deg,#dfe6f3,#9c9c9c);
+      display:flex;justify-content:center;
+    }
+    .app{
+      width:100%;max-width:420px;min-height:100vh;
+      display:flex;flex-direction:column;
+    }
+    /* HEADER */
+    header{
+      height:56px;background:#cfd8ea;
+      display:flex;align-items:center;justify-content:space-between;
+      padding:0 16px;border-bottom:2px solid #4da3ff;
+    }
+    header h1{font-size:14px;margin:0;letter-spacing:1px}
+    .avatar{
+      width:30px;height:30px;border-radius:50%;background:#eee;
+      display:flex;align-items:center;justify-content:center
+    }
+    /* CONTENT */
+    .content{flex:1;padding:16px}
+    .card{
+      background:#fdeeee;border-radius:20px;padding:18px;min-height:100%
+    }
+    .subtitle{font-size:13px;color:#444}
+    .title{
+      background:#e6e6e6;border-radius:18px;
+      padding:10px;text-align:center;font-weight:bold;margin:8px 0 16px
+    }
+    /* FILTER */
+    .filter{
+      display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:12px
+    }
+    .filter input,.filter select{
+      width:100%;padding:6px;border:none;border-radius:6px;outline:none
+    }
+    .search{
+      grid-column:1/3;display:flex;gap:6px
+    }
+    .search button{
+      border:none;border-radius:6px;padding:6px 10px;background:#e0e0e0
+    }
+    /* TABLE */
+    .table-wrap{
+      background:#fff3f3;border-radius:12px;margin-top:12px;
+      padding:6px;overflow-x:auto
+    }
+    table{width:100%;border-collapse:collapse;font-size:11px}
+    th,td{padding:6px;text-align:left;border-bottom:1px solid #ccc}
+    th{background:#e6e6e6}
+    .status{
+      font-weight:bold;font-size:10px
+    }
+    .selesai{color:green}
+    .batal{color:red}
+    .detail{color:#007bff;font-size:10px}
+    /* MENU */
+    .menu-grid{
+      display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px
+    }
+    .menu{
+      background:#e6e6e6;border-radius:14px;padding:12px;
+      text-align:center;font-size:12px
+    }
+    .menu.full{grid-column:1/3}
+    /* FOOTER */
+    .footer{
+      height:56px;background:#f3f3f3;border-top:1px solid #ccc;
+      display:flex;justify-content:space-between;align-items:center;padding:0 24px
+    }
+    /* DESKTOP */
+    @media(min-width:768px){
+      .app{max-width:1200px}
+      header{height:70px;padding:0 32px}
+      header h1{font-size:18px}
+      .content{padding:40px}
+      .card{max-width:1100px;margin:auto;padding:40px}
+      .filter{grid-template-columns:1fr 1fr 1fr}
+      .search{grid-column:auto}
+      table{font-size:14px}
+      th,td{padding:10px}
+      .menu{font-size:14px;padding:18px}
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>EFLORIST</h1>
+      <div class="avatar">🌸</div>
+    </header>
+
+    <div class="content">
+      <div class="card">
+        <div class="subtitle">Manajemen Toko</div>
+        <div class="title">Riwayat Pesanan (Selesai dan Dibatalkan)</div>
+
+        <div class="filter">
+          <select>
+            <option>Filter Status</option>
+            <option>Selesai</option>
+            <option>Dibatalkan</option>
+          </select>
+          <input type="date" />
+          <div class="search">
+            <input type="text" placeholder="Cari ID" />
+            <button>🔍</button>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <tr>
+              <th>ID Pesanan</th>
+              <th>Pelanggan</th>
+              <th>Total</th>
+              <th>Status</th>
+              <th>Tanggal</th>
+              <th>Aksi</th>
+            </tr>
+            <tr>
+              <td>EFF00123</td>
+              <td>Ahmad Jaya</td>
+              <td>Rp 500K</td>
+              <td class="status batal">DIBATALKAN</td>
+              <td>14/10/25</td>
+              <td class="detail">DETAIL</td>
+            </tr>
+            <tr>
+              <td>EFF00124</td>
+              <td>Riska Dewi</td>
+              <td>Rp 375K</td>
+              <td class="status selesai">SELESAI</td>
+              <td>15/10/25</td>
+              <td class="detail">DETAIL</td>
+            </tr>
+            <tr>
+              <td>EFF00125</td>
+              <td>Siti Aisyah</td>
+              <td>Rp 420K</td>
+              <td class="status selesai">SELESAI</td>
+              <td>16/10/25</td>
+              <td class="detail">DETAIL</td>
+            </tr>
+          </table>
+        </div>
+
+        <div class="menu-grid">
+          <div class="menu">Daftar Pesanan</div>
+          <div class="menu">Kelola Produk</div>
+          <a href="monitorulasan.html"><div class="menu full">Mon. Ulasan</div></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div>👤</div>
+      <div>🚪</div>
+    </div>
+  </div>
+</body>
+</html>

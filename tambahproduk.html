@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Tambah / Edit Produk - Efflorist</title>
+
+<style>
+body{
+    margin:0;
+    font-family:"Poppins", sans-serif;
+    background:#e6e6ea;
+}
+
+/* CONTAINER */
+.app{
+    width:1200px;
+    margin:30px auto;
+    background:#fbeeee;
+    border-radius:22px;
+    padding:25px;
+    box-shadow:0 5px 18px rgba(0,0,0,0.15);
+}
+
+/* HEADER */
+.header{
+    background:#cfd6ea;
+    padding:18px 25px;
+    border-radius:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-weight:bold;
+    font-size:22px;
+    letter-spacing:2px;
+}
+
+.profile{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    background:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* TITLE */
+.sub-title{
+    margin-top:15px;
+    font-size:14px;
+    opacity:0.8;
+}
+
+.title{
+    margin:15px 0;
+    background:#e4e0e6;
+    padding:12px;
+    border-radius:14px;
+    font-size:22px;
+    font-weight:600;
+    text-align:center;
+}
+
+/* FORM WRAPPER */
+.form-box{
+    background:#fdeeee;
+    padding:25px;
+    border-radius:18px;
+}
+
+/* SECTION */
+.section-title{
+    font-weight:600;
+    margin-bottom:15px;
+}
+
+/* FORM GRID */
+.form-grid{
+    display:grid;
+    grid-template-columns: 1fr 2fr;
+    gap:15px 20px;
+    align-items:center;
+}
+
+.form-grid input,
+.form-grid textarea{
+    padding:10px 12px;
+    border:none;
+    border-radius:8px;
+    background:#fff;
+    outline:none;
+}
+
+textarea{
+    resize:none;
+    height:70px;
+}
+
+/* DIVIDER */
+.divider{
+    height:1px;
+    background:#ccc;
+    margin:25px 0;
+}
+
+/* SIZE OPTION */
+.size-box{
+    display:flex;
+    gap:20px;
+}
+
+.size-box label{
+    display:flex;
+    align-items:center;
+    gap:5px;
+}
+
+/* UPLOAD */
+.upload-box{
+    display:flex;
+    gap:15px;
+}
+
+.upload-box button{
+    padding:8px 15px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    background:#e4e0e6;
+}
+
+/* SAVE */
+.save-btn{
+    margin:25px auto 0;
+    display:block;
+    padding:12px 25px;
+    border:none;
+    border-radius:14px;
+    background:#e4e0e6;
+    font-weight:600;
+    cursor:pointer;
+}
+
+/* MENU ADMIN */
+.menu-admin{
+    margin-top:30px;
+    display:grid;
+    grid-template-columns: repeat(2,1fr);
+    gap:15px;
+}
+
+.menu-admin button{
+    padding:12px;
+    border:none;
+    border-radius:15px;
+    background:#e4e0e6;
+    cursor:pointer;
+}
+
+/* FOOTER */
+.footer{
+    margin-top:35px;
+    background:#f2e4e6;
+    padding:15px;
+    border-radius:15px;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+}
+
+.footer .icon{
+    width:55px;
+    height:55px;
+    background:#fff;
+    border-radius:18px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    box-shadow:0 0 6px rgba(0,0,0,0.1);
+}
+</style>
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- HEADER -->
+    <div class="header">
+        <div class="logo">EFFLORIST</div>
+        <div class="profile">🌸</div>
+    </div>
+
+    <div class="sub-title">Manajemen Toko</div>
+
+    <div class="title">Tambah / Edit Detail Produk</div>
+
+    <!-- FORM -->
+    <div class="form-box">
+        <a href="keranjang.html"> <span>TAMBAH PRODUK BARU</span></a>
+
+       <!-- <a href="tambahproduk.html"><div class="section-title"></div></a> -->
+
+        <div class="form-grid">
+            <label>Nama Produk :</label>
+            <input type="text">
+
+            <label>Kategori :</label>
+            <input type="text">
+
+            <label>Deskripsi Produk :</label>
+            <textarea></textarea>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="form-grid">
+            <label>Harga Jual :</label>
+            <input type="text">
+
+            <label>Jumlah Stok :</label>
+            <input type="number">
+
+            <label>Pilihan Ukuran :</label>
+            <div class="size-box">
+                <label><input type="checkbox"> Kecil</label>
+                <label><input type="checkbox"> Sedang</label>
+                <label><input type="checkbox" checked> Besar</label>
+            </div>
+
+            <label>Gambar Produk :</label>
+            <div class="upload-box">
+                <button>Upload Foto</button>
+                <button>Batal</button>
+            </div>
+        </div>
+
+        <button class="save-btn">Simpan Perubahan / Tambah Produk</button>
+
+    </div>
+
+    <!-- MENU -->
+    <div class="menu-admin">
+        <button>Daftar Pesanan</button>
+        <button>Riwayat Pesanan</button>
+        <button>Kelola Produk</button>
+        <button>Mon. Ulasan</button>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        <div class="icon">👤</div>
+        <div class="icon">🚪</div>
+    </div>
+
+</div>
+
+</body>
+</html>

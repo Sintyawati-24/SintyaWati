@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Florist | Update Status Pesanan</title>
+  <style>
+    *{box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+    body{
+      margin:0;
+      min-height:100vh;
+      background:linear-gradient(180deg,#dfe6f3,#9c9c9c);
+      display:flex;
+      justify-content:center;
+    }
+    .app{
+      width:100%;
+      max-width:420px; /* HP */
+      min-height:100vh;
+      display:flex;
+      flex-direction:column;
+    }
+    /* HEADER */
+    header{
+      height:56px;
+      background:#cfd8ea;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:0 16px;
+    }
+    header h1{
+      font-size:14px;margin:0;letter-spacing:1px
+    }
+    .avatar{
+      width:30px;height:30px;border-radius:50%;background:#eee;
+      display:flex;align-items:center;justify-content:center
+    }
+    /* CONTENT */
+    .content{flex:1;padding:16px}
+    .card{
+      background:#fdeeee;border-radius:20px;padding:18px;min-height:100%
+    }
+    .subtitle{
+      font-size:13px;color:#444;margin-bottom:4px
+    }
+    .title{
+      text-align:center;font-weight:bold;margin:8px 0 16px
+    }
+    .panel{
+      background:#fff3f3;border-radius:14px;padding:12px
+    }
+    .grid{
+      display:grid;grid-template-columns:1fr;gap:12px
+    }
+    .box{
+      background:#fdeeee;border-radius:12px;padding:12px;font-size:12px
+    }
+    .box h3{
+      margin:0 0 6px;font-size:13px
+    }
+    .status{
+      font-weight:bold
+    }
+    textarea,select{
+      width:100%;border:none;border-radius:8px;padding:8px;
+      background:#fff;outline:none;font-size:12px
+    }
+    .actions{
+      display:flex;gap:12px;margin:16px 0
+    }
+    .btn{
+      flex:1;padding:10px;border:none;border-radius:8px;
+      background:#e0e0e0;font-size:12px;cursor:pointer
+    }
+    .menu-grid{
+      display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px
+    }
+    .menu{
+      background:#e6e6e6;border-radius:14px;padding:12px;
+      text-align:center;font-size:12px
+    }
+    /* FOOTER */
+    .footer{
+      height:56px;background:#f3f3f3;border-top:1px solid #ccc;
+      display:flex;justify-content:space-between;align-items:center;padding:0 24px
+    }
+    /* DESKTOP */
+    @media(min-width:768px){
+      .app{max-width:1200px}
+      header{height:70px;padding:0 32px}
+      header h1{font-size:18px}
+      .content{padding:40px}
+      .card{max-width:1000px;margin:auto;padding:40px}
+      .grid{grid-template-columns:1fr 1fr;gap:20px}
+      .box{font-size:14px}
+      .box h3{font-size:16px}
+      textarea,select{font-size:14px}
+      .btn{font-size:14px;padding:14px;transition:.2s}
+      .btn:hover{transform:translateY(-2px)}
+      .menu{font-size:14px;padding:18px}
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>EFLORIST</h1>
+      <div class="avatar">🌸</div>
+    </header>
+
+    <div class="content">
+      <div class="card">
+        <div class="subtitle">Manajemen Toko</div>
+        <div class="title">Update Status Pesanan</div>
+
+        <div class="panel">
+          <div class="grid">
+            <div class="box">
+              <h3>Detail Pesanan</h3>
+              <p><b>Pelanggan:</b> Riska Dewi</p>
+              <p><b>Alamat:</b> Jl. Sudirman No.12</p>
+              <p><b>Daftar Item:</b><br>- 1x Buket Lily Premium<br>- 1x Buket Custom</p>
+              <p><b>Total Bayar:</b> Rp 675.000</p>
+            </div>
+
+            <div class="box">
+              <h3>Pembaruan Status</h3>
+              <p>Status Saat Ini: <span class="status">DIPROSES</span></p>
+              <label>Ubah Status ke:</label>
+              <select>
+                <option>DIPROSES</option>
+                <option>DIBATALKAN</option>
+                <option>DIKIRIM</option>
+                <option>SELESAI</option>
+              </select>
+              <label style="margin-top:8px;display:block">Catatan Internal:</label>
+              <textarea placeholder="Tambahkan catatan..."></textarea>
+            </div>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button class="btn">Kembali</button>
+          <a href="statusterupdate.html"><button class="btn">Konfirmasi Update</button></a>
+        </div>
+
+        <div class="menu-grid">
+          <div class="menu">Daftar Pesanan</div>
+          <div class="menu">Riwayat Pesanan</div>
+          <a href="editproduk.html"><div class="menu">Kelola Produk</div></a>
+          <div class="menu">Mon. Ulasan</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div>👤</div>
+      <div>🚪</div>
+    </div>
+  </div>
+</body>
+</html>

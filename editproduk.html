@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard Admin - Efflorist</title>
+
+<style>
+body{
+    margin:0;
+    font-family: "Poppins", sans-serif;
+    background:#e6e6ea;
+}
+
+/* CONTAINER */
+.app{
+    width:1200px;
+    margin:30px auto;
+    background:#fbeeee;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* HEADER */
+.header{
+    background:#cfd6ea;
+    padding:18px 25px;
+    border-radius:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-weight:bold;
+    font-size:22px;
+    letter-spacing:2px;
+}
+
+.profile{
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    background:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+/* TITLE */
+.sub-title{
+    margin-top:15px;
+    font-size:14px;
+    opacity:0.8;
+}
+
+.title{
+    margin:15px 0;
+    background:#e4e0e6;
+    padding:12px;
+    border-radius:12px;
+    font-size:22px;
+    font-weight:600;
+    text-align:center;
+}
+
+/* BUTTON TAMBAH */
+.btn-add{
+    width:220px;
+    padding:10px;
+    border:none;
+    border-radius:10px;
+    background:#fff;
+    cursor:pointer;
+    font-weight:600;
+}
+
+/* FILTER */
+.filter-bar{
+    margin:20px 0;
+    display:flex;
+    gap:15px;
+}
+
+.search{
+    flex:1;
+    display:flex;
+    align-items:center;
+    background:#fff;
+    border-radius:10px;
+    padding:8px 12px;
+}
+
+.search input{
+    border:none;
+    outline:none;
+    width:100%;
+    margin-left:8px;
+}
+
+.filter-btn{
+    padding:10px 15px;
+    border:none;
+    border-radius:10px;
+    background:#e6e6ea;
+    cursor:pointer;
+}
+
+/* TABLE */
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:#fff;
+    border-radius:12px;
+    overflow:hidden;
+}
+
+th, td{
+    padding:12px;
+    font-size:14px;
+    border-bottom:1px solid #eee;
+    text-align:left;
+}
+
+th{
+    background:#f2f2f2;
+}
+
+/* ACTION BUTTON */
+.action{
+    margin:15px 0;
+    display:flex;
+    gap:15px;
+}
+
+.action button{
+    width:140px;
+    padding:10px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    background:#e4e0e6;
+}
+
+/* MENU BUTTON */
+.menu-admin{
+    margin-top:25px;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+.menu-admin button{
+    padding:12px 20px;
+    border:none;
+    border-radius:15px;
+    background:#e4e0e6;
+    cursor:pointer;
+    font-weight:500;
+}
+
+/* FOOTER */
+.footer{
+    margin-top:40px;
+    background:#f2e4e6;
+    padding:15px;
+    border-radius:15px;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+}
+
+.footer .icon{
+    width:55px;
+    height:55px;
+    background:#fff;
+    border-radius:18px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    box-shadow:0 0 6px rgba(0,0,0,0.1);
+}
+</style>
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- HEADER -->
+    <div class="header">
+        <div class="logo">EFFLORIST</div>
+        <div class="profile">👤</div>
+    </div>
+
+    <div class="sub-title">Dashboard Admin</div>
+
+    <div class="title">Manajemen Katalog Produk</div>
+
+    <button class="btn-add">+ TAMBAH PRODUK BARU</button>
+
+    <!-- FILTER -->
+    <div class="filter-bar">
+        <div class="search">
+            🔍 <input type="text" placeholder="Cari produk">
+        </div>
+        <button class="filter-btn">Filter Kategori</button>
+        <button class="filter-btn">Filter Stok</button>
+    </div>
+
+    <!-- TABLE -->
+    <table>
+        <tr>
+            <th>ID Produk</th>
+            <th>Nama Produk</th>
+            <th>Kategori</th>
+            <th>Stok</th>
+            <th>Harga</th>
+            <th>Aksi</th>
+        </tr>
+        <tr>
+            <td>KB01</td>
+            <td>Lily Premium</td>
+            <td>Buket Bunga</td>
+            <td>15 pcs</td>
+            <td>Rp 400K</td>
+            <td>EDIT</td>
+        </tr>
+        <tr>
+            <td>KB02</td>
+            <td>Mawar Pink</td>
+            <td>Buket Bunga</td>
+            <td>08 pcs</td>
+            <td>Rp 250K</td>
+            <td>EDIT</td>
+        </tr>
+        <tr>
+            <td>AC01</td>
+            <td>Ribbon</td>
+            <td>Aksesoris</td>
+            <td>50 pcs</td>
+            <td>Rp 20K</td>
+            <td>EDIT</td>
+        </tr>
+    </table>
+
+    <!-- ACTION -->
+    <div class="action">
+        <button>Edit</button>
+        <button>Hapus</button>
+    </div>
+
+    <!-- MENU -->
+    <div class="menu-admin">
+        <button>Daftar Pesanan</button>
+        <button>Riwayat Pesanan</button>
+        <button>Mon. Ulasan</button>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        <div class="icon">👤</div>
+        <div class="icon">🚪</div>
+    </div>
+
+</div>
+
+</body>
+</html>

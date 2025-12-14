@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manajemen Toko | EFFLORIST</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<br>
+<br>
+<body>
+<br>
+    <header class="navbar">
+           <a href="profil pegawai.html"><button class="btn btn-profil">PROFIL</button></a>
+            <a href="logout pegawai.html"><button class="btn btn-logout">LOGOUT</button></a>
+        </nav>
+        </header>
+<br>
+
+    <main class="dashboard-wrapper">
+        <aside class="sidebar-menu">
+            <h2 class="sidebar-title">Manajemen Toko</h2>
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active">
+                    <i class="fas fa-history"></i> Riwayat Pesanan
+                </a>
+                <a href="editproduk.html" class="nav-item">
+                    <i class="fas fa-boxes"></i> Kelola Produk
+                </a>
+                <a href="monitorulasan.html" class="nav-item">
+                    <i class="fas fa-comments"></i> Mon. Ulasan
+                </a>
+            </nav>
+        </aside>
+
+        <section class="content-container">
+            
+            <div class="content-header-card">
+                <h3 class="header-title-box">
+                    Daftar Pesanan Aktif (Menunggu Diproses)
+                </h3>
+            </div>
+
+            <div class="order-management-panel">
+                
+                <div class="controls-area">
+                    <div class="control-group">
+                        <label for="filter">Filter:</label>
+                        <select id="filter" class="control-input">
+                            <option></option>
+                        </select>
+                    </div>
+                    <div class="control-group">
+                        <label for="sort">Urutkan:</label>
+                        <select id="sort" class="control-input">
+                            <option></option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="table-area">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>ID Pesanan</th>
+                                <th>Pelanggan</th>
+                                <th>Total</th>
+                                <th>Status</th>
+                                <th>Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>EFL00124</td>
+                                <td>Riska Dewi</td>
+                                <td>Rp 370k</td>
+                                <td class="status-diproses">[DIPROSES]</td>
+                                <td class="action-detail">[DETAIL]</td>
+                            </tr>
+                            <tr>
+                                <td>EFL00123</td>
+                                <td>Ahmad Jaya</td>
+                                <td>Rp 550k</td>
+                                <td class="status-diproses">[DIPROSES]</td>
+                                <td class="action-detail">[DETAIL]</td>
+                            </tr>
+                            <tr>
+                                <td>EFL00122</td>
+                                <td>Sintya Wati</td>
+                                <td>Rp 250k</td>
+                                <td class="status-dikirim">[DIKIRIM]</td>
+                                <td class="action-detail">[DETAIL]</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div class="update-action-area">
+                    <a href="updatestatus.html"><button class="btn btn-update">UPDATE STATUS</button></a>
+                </div>
+            </div>
+
+        </section>
+    </main>
+</body>
+</html>

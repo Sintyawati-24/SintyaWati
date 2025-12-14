@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Riwayat Pesanan - Desktop</title>
+  <style>
+    *{box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+    body{margin:0;background:#f1f1f1}
+
+    /* LAYOUT */
+    .layout{display:flex;min-height:100vh}
+
+    /* SIDEBAR */
+    .sidebar{
+      width:240px;
+      background:#dbe2f1;
+      padding:20px
+    }
+    .brand{font-weight:700;font-size:20px;margin-bottom:30px}
+    .menu a{
+      display:block;
+      padding:10px 12px;
+      margin-bottom:8px;
+      text-decoration:none;
+      color:#000;
+      border-radius:8px
+    }
+    .menu a.active,.menu a:hover{background:#c7d2fe}
+
+    /* MAIN */
+    .main{flex:1;padding:30px}
+
+    .topbar{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      margin-bottom:20px
+    }
+
+    .search{
+      background:#fff;
+      padding:8px 14px;
+      border-radius:20px;
+      width:320px;
+      display:flex;
+      gap:8px
+    }
+    .search input{border:none;outline:none;width:100%}
+
+    .content{
+      background:#f7eded;
+      border-radius:16px;
+      padding:20px
+    }
+
+    .title{
+      background:#e9e9e9;
+      padding:12px;
+      border-radius:20px;
+      text-align:center;
+      font-weight:600;
+      margin-bottom:16px
+    }
+
+    .alert{
+      background:#e3e3e3;
+      border:2px solid #2f6bff;
+      border-radius:10px;
+      padding:12px;
+      margin-bottom:16px
+    }
+    .alert b{display:block}
+
+    .orders{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+
+    .card{
+      background:#e3e3e3;
+      border-radius:12px;
+      padding:14px;
+      font-size:14px
+    }
+    .card p{margin:6px 0}
+
+    .status-proses{color:#2563eb;font-weight:600}
+    .status-selesai{color:#16a34a;font-weight:600}
+
+    .btn{
+      margin-top:20px;
+      padding:12px 24px;
+      border:none;
+      border-radius:20px;
+      background:#e9e9e9;
+      font-weight:600
+    }
+
+    @media(max-width:900px){
+      .orders{grid-template-columns:1fr}
+      .sidebar{display:none}
+    }
+  </style>
+</head>
+<body>
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand">EFFLORIST</div>
+    <nav class="menu">
+      <a href="dasboard.html">Dashboard</a>
+      <a href="dasboard.html">Produk</a>
+      <a href="keranjang.html" class="active">Riwayat Pesanan</a>
+      <a href="profilsaya.html">Akun</a>
+    </nav>
+  </aside>
+
+  <main class="main">
+    <div class="topbar">
+      <div class="search">🔍 <input placeholder="Cari Bunga Sesuai Impian"></div>
+     <a href="keranjang.html"> <div>🛒 </div></a>
+    </div>
+
+    <section class="content">
+      <div class="title">Riwayat Pesanan Anda</div>
+
+      <div class="alert">
+        <b>PEMBAYARAN SUKSES!</b>
+        Pesanan akan segera diproses.<br>
+        <a href="ulasan.html">[ Berikan Ulasan ]</a>
+      </div>
+
+      <div class="orders">
+        <div class="card">
+          <p><b>ID Order:</b> #EFF00123</p>
+          <p>Tgl: 21 Okt 2025</p>
+          <p>2 Item (Bucket Lily, Bucket Custom)</p>
+          <p><b>Total:</b> Rp 370.000</p>
+          <p class="status-proses">STATUS: DIPROSES</p>
+        </div>
+
+        <div class="card">
+          <p><b>ID Order:</b> #EFF00122</p>
+          <p>Tgl: 15 Okt 2025</p>
+          <p>1 Item (Bucket Mawar)</p>
+          <p><b>Total:</b> Rp 250.000</p>
+          <p class="status-selesai">STATUS: SELESAI</p>
+        </div>
+      </div>
+
+      <button class="btn">Lihat Detail Pembayaran/Status</button>
+    </section>
+  </main>
+</div>
+
+</body>
+</html>
